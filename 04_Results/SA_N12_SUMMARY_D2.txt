@@ -41,7 +41,7 @@ theta=0 (60 hucre) yeniden kosu: SA 50/9/1; own ABC 17/24/19; own GA 11/43/6; li
 2026-11-20 KAMPANYA30 (240 hucre x 30 kosu) + FAKTORIYEL30 (72 hucre x 30 kosu) ozeti: bkz CAMPAIGN30_SUMMARY_D2.txt, FACTORIAL30_SUMMARY_D2.txt.
 Faktoriyel (kesinle eslesme %): SA_full 86, SA_plain 70, SAkeys 47, ownABC(yerel kodlama) 45, ownGA 29, libABC(keys) 22, gABC 16, GWO 7, TLBO 6.
 Yorum: hem arama paradigmasi (SA > populasyon; keys uzerinde bile 47 vs 22) hem kodlama (yerel > keys; ABC 45 vs 22) etkili; en iyi = SA + yerel kodlama + faz-1 onarimi. Kutuphane yontemleri (TLBO/GWO/ABC) bu problemde gercekten zorlaniyor (<=22%).
-Hakem (ic+dis) ortak: bagimsiz yontem makalesi icin yetersiz (yeni yontem degil, n>=14 olcekleme + ALNS/MILP + ayarli rakip yok); D2 icinde kisa not/ek ya da D3 icin n>=14 ve guclu rakip gerekir.
+Hakem (ic+dis) ortak: bagimsiz yontem makalesi icin yetersiz (yeni yontem degil, n>=14 olcekleme + ALNS/MILP + ayarli rakip yok); D2 icinde kisa not/ek ya da ayri bir calisma icin n>=14 ve guclu rakip gerekir.
 Kisitlar: faktoriyel 72 hucre (ornek 1001-1003); SAkeys/ownABC ayarlanmadi; kosu tohumlari rakipler arasi ayni.
 
 2026-11-20 DUZELTME (tolerans): T+0.05 kosularinda theta=0 hucrelerden AUS_base 1003 k2 ve LA_base 1007 k2'de sezgisel degerler kesin E_exact'in ALTINA iner (orn. 1079.182 vs 1088.293; cephe noktasi Tmin'in 0.03 s ustunde, T+0.05 icine giriyor). Hata degil, T toleransi. Analizlerde 'eslesme' = deger <= E_exact + 1e-3 olarak guncellendi (SA_full 76.0->76.3; faktoriyel 86.2->86.5). Sonuclar degismedi.
